@@ -324,11 +324,38 @@
       btn.disabled = true;
       btn.textContent = 'Sending... Meharbani karke intezar karein';
 
-    try {
+        try {
       const formData = new FormData(form);
+      const fileInput = form.querySelector('input[type="file"]');
+      const file = fileInput && fileInput.files && fileInput.files[0];
+
+      if (!file) {
+        throw new Error('Payment screenshot lazmi attach karein.');
+      }
+
+      const imgData = new FormData();
+      imgData.append('image', file);
+
+      const imgRes = await fetch('https://api.imgbb.com/1/upload?key=715829e1037b540919332b2eabcd4af9', {
+        method: 'POST',
+        body: imgData
+      });
+      const imgJson = await imgRes.json();
+
+      if (!imgRes.ok || !imgJson.success) {
+        throw new Error('Screenshot upload nahi ho saka.');
+      }
+
+      if (fileInput && fileInput.name) {
+        formData.delete(fileInput.name);
+      }
+      formData.delete('screenshot');
+
       formData.append('access_key', 'b317791d-ad0d-4310-8d23-4d589e8a7e4f');
       formData.append('subject', 'Sirat-e-Mustaqeem — New Joining Request');
       formData.append('from_name', 'Sirat-e-Mustaqeem Website');
+      formData.append('payment_screenshot_url', imgJson.data.url);
+      formData.append('payment_screenshot_viewer', imgJson.data.url_viewer);
 
       const res = await fetch('https://api.web3forms.com/submit', {
         method: 'POST',
