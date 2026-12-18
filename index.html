@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sirat-e-Mustaqeem Community — Deen & Halal Rozgar</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #fbfaf5;
+      color: #132a23;
+    }
+    .font-arabic { font-family: 'Amiri', serif; }
+    .emerald-grad {
+      background: linear-gradient(135deg, #064e3b 0%, #022c22 100%);
+    }
+    .gold-grad {
+      background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+    }
+    .modal-backdrop {
+      background: rgba(2, 44, 34, 0.72);
+      backdrop-filter: blur(4px);
+    }
+  </style>
+</head>
+<body class="antialiased">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-emerald-100">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-full emerald-grad flex items-center justify-center text-amber-300 font-bold text-lg shadow-sm">
+          س
+        </div>
+        <div>
+          <h1 class="font-extrabold text-emerald-950 text-sm sm:text-base leading-tight">Sirat-e-Mustaqeem</h1>
+          <p class="text-[11px] text-emerald-700 font-medium">Deen & Halal Rozgar Community</p>
+        </div>
+      </div>
+      <button onclick="openModal()" class="emerald-grad hover:opacity-95 text-white text-xs sm:text-sm font-bold px-4 py-2 rounded-full shadow-sm transition">
+        Join Now • Rs. 3,000
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="emerald-grad text-white relative overflow-hidden">
+    <div class="max-w-4xl mx-auto px-4 py-14 sm:py-20 text-center relative z-10">
+      <p class="font-arabic text-2xl sm:text-3xl text-amber-300 mb-3" dir="rtl">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
+      <span class="inline-block bg-white/10 border border-amber-300/30 text-amber-200 text-xs font-semibold px-3.5 py-1 rounded-full mb-5">
+        Islamic Deen & Halal Earning Community
+      </span>
+      <h2 class="text-3xl sm:text-5xl font-extrabold leading-tight mb-5">
+        Deen Ke Raste Par Chalein,<br />
+        <span class="text-amber-300">Halal Rozgar</span> Apnayein
+      </h2>
+      <p class="text-emerald-100 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto mb-8">
+        Yeh sirf ek group nahi, balke ek aisi roohani aur bharosamand community hai jo aap ko
+        <strong>Deen-e-Islam ki sahi batain</strong> sikhate hue mukammal <strong>halal tareeqay se online aur offline kamana</strong> sikhati hai.
+        Jab tak aap ka apna business start nahi ho jata aur earning shuru nahi hoti, yeh community har qadam par aap ka saath degi,
+        aap ki <strong>mukammal support aur free promotion</strong> karegi.
+      </p>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+        <button onclick="openModal()" class="w-full sm:w-auto gold-grad hover:opacity-95 text-white font-bold px-8 py-3.5 rounded-full shadow-lg text-sm sm:text-base transition">
+          Abhi Community Join Karein (Rs. 3,000)
+        </button>
+        <a href="#details" class="w-full sm:w-auto bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold px-6 py-3.5 rounded-full text-sm transition">
+          Mazeed Tafseelat
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Paragraph & Features -->
+  <section id="details" class="max-w-5xl mx-auto px-4 py-12 sm:py-16">
+    <div class="bg-white border border-emerald-100 rounded-3xl p-6 sm:p-10 shadow-sm mb-10">
+      <h3 class="text-xl sm:text-2xl font-extrabold text-emerald-950 mb-4">Hamari Community Ka Maqsad</h3>
+      <p class="text-slate-700 text-sm sm:text-base leading-relaxed mb-4">
+        Aaj ke daur mein jahan har taraf ghalat aur haram tareeqon ki bharmaar hai, wahan <strong>Sirat-e-Mustaqeem Community</strong> ka maqsad hai ke aap ko Deen ke seedhay raste par rakhte hue izzat aur barkat wala <strong>halal rozgar</strong> kamane ke kabil banaya jaye. Yahan rozana <strong>Quran o Hadith ki batain, Islamic reminders, aur zindagi behtar banane wale nuskhe</strong> share kiye jate hain — aur uske sath sath aap ko step-by-step sikhaya jata hai ke kam sarmaye (ya baghair sarmaye) ke apna halal kaam kaise shuru karein.
+      </p>
+      <p class="text-slate-700 text-sm sm:text-base leading-relaxed">
+        Hamara wada hai ke <strong>sirf 3,000 PKR</strong> ek-dafa (one-time) joining fee ke baad hum aap ko akela nahi chhorenge. Jab tak aap ka business start nahi ho jata aur aap ki earning shuru nahi hoti, tab tak hamari team aur poori community aap ki <strong>har tarah se help, guidance aur promotion</strong> karti rahegi.
+      </p>
+    </div>
+
+    <!-- Special Highlight for Sisters / Girls -->
+    <div class="bg-gradient-to-br from-amber-50 to-emerald-50 border-2 border-amber-300/70 rounded-3xl p-6 sm:p-9 shadow-sm mb-10">
+      <div class="flex flex-col sm:flex-row items-start gap-4">
+        <div class="w-12 h-12 rounded-2xl gold-grad text-white flex items-center justify-center text-2xl shrink-0 shadow-sm">
+          ✦
+        </div>
+        <div>
+          <span class="inline-block bg-amber-200/70 text-amber-950 text-[11px] font-bold px-3 py-1 rounded-full mb-2">
+            Khaas Paigham Hamari Behnon Aur Betiyon Ke Liye
+          </span>
+          <h3 class="text-xl sm:text-2xl font-extrabold text-emerald-950 mb-2">
+            Larkiyon Ke Liye Behtareen Aur Mehfooz Opportunity
+          </h3>
+          <p class="text-slate-700 text-sm sm:text-base leading-relaxed">
+            Yeh community khaas tor par <strong>larkiyon aur khawateen ke liye ek behtareen opportunity</strong> hai. Hamari <strong>behnein aur betiyan</strong> hamara maan aur izzat hain — is liye unhein yahan <strong>zyada support, khaas tawajjo aur mukammal rehnumai</strong> di jayegi. Chahe wo ghar baithe halal earning start karna chahti hon ya apna chhota business barhana chahti hon, jab tak wo kamyab aur khud-kafeel nahi ho jatin, yeh community un ke saath mazbooti se khari rahegi.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3 Key Pillars -->
+    <div class="grid sm:grid-cols-3 gap-5 mb-10">
+      <div class="bg-white border border-emerald-100 rounded-2xl p-6 shadow-sm">
+        <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-800 flex items-center justify-center font-bold text-lg mb-3">1</div>
+        <h4 class="font-bold text-emerald-950 mb-1.5">Deen Ki Batain & Tarbiyat</h4>
+        <p class="text-slate-600 text-sm leading-relaxed">Rozana Islamic reminders, acha ikhlaq, aur halal o haram ki pehchan jo zindagi mein barkat laati hai.</p>
+      </div>
+      <div class="bg-white border border-emerald-100 rounded-2xl p-6 shadow-sm">
+        <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center font-bold text-lg mb-3">2</div>
+        <h4 class="font-bold text-emerald-950 mb-1.5">Asan Halal Earning Tariqa</h4>
+        <p class="text-slate-600 text-sm leading-relaxed">Step-by-step tareeqa jis se aap baghair dhokay aur sood ke apna halal business aur earning shuru karein.</p>
+      </div>
+      <div class="bg-white border border-emerald-100 rounded-2xl p-6 shadow-sm">
+        <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-800 flex items-center justify-center font-bold text-lg mb-3">3</div>
+        <h4 class="font-bold text-emerald-950 mb-1.5">Full Support & Promotion</h4>
+        <p class="text-slate-600 text-sm leading-relaxed">Jab tak aap ki earning shuru na ho jaye, community aap ke kaam ki promotion aur mukammal madad karegi.</p>
+      </div>
+    </div>
+
+    <!-- Membership Fee CTA Card -->
+    <div class="emerald-grad text-white rounded-3xl p-7 sm:p-10 text-center shadow-md">
+      <p class="text-amber-300 text-xs font-bold uppercase tracking-wider mb-2">Lifetime Community Support</p>
+      <h3 class="text-2xl sm:text-3xl font-extrabold mb-2">Joining Fee: <span class="text-amber-300">Rs. 3,000</span></h3>
+      <p class="text-emerald-100 text-sm max-w-xl mx-auto mb-6">
+        Fee jama karwane ke baad apna screenshot aur Instagram ID upload karein. Aap ko Instagram Group ka link mil jayega aur payment verify hone par Admin aap ko approve kar denge.
+      </p>
+      <button onclick="openModal()" class="gold-grad hover:opacity-95 text-white font-bold px-9 py-3.5 rounded-full shadow-lg text-sm sm:text-base transition">
+        Pay & Join Instagram Group
+      </button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-emerald-100 bg-white py-6 text-center text-xs text-slate-500">
+    © 2026 Sirat-e-Mustaqeem Community. All rights reserved.
+  </footer>
+
+  <!-- Join & Payment Modal -->
+  <div id="joinModal" class="hidden fixed inset-0 z-50 modal-backdrop flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-white w-full max-w-lg rounded-3xl shadow-2xl overflow-hidden my-8">
+      <!-- Modal Header -->
+      <div class="emerald-grad text-white px-6 py-4 flex items-center justify-between">
+        <div>
+          <h3 class="font-bold text-base sm:text-lg">Community Join Karein</h3>
+          <p class="text-emerald-200 text-xs">Fee: Rs. 3,000 (One-Time)</p>
+        </div>
+        <button onclick="closeModal()" class="w-8 h-8 rounded-full bg-white/15 hover:bg-white/25 flex items-center justify-center text-lg leading-none">&times;</button>
+      </div>
+
+      <div class="p-6">
+        <!-- STEP 1: Payment Details -->
+        <div id="step1">
+          <p class="text-xs font-bold text-emerald-800 uppercase tracking-wide mb-2">Step 1: Rs. 3,000 Send Karein</p>
+          <p class="text-slate-600 text-xs sm:text-sm mb-4">
+            Aap <strong>EasyPaisa, JazzCash, SadaPay, NayaPay, Bank Transfer</strong> ya <strong>Debit/Credit Card</strong> se neeche diye gaye UBL account mein Rs. 3,000 send karein:
+          </p>
+
+          <div class="bg-emerald-50 border border-emerald-200 rounded-2xl p-4 space-y-3 mb-5">
+            <div class="flex items-center justify-between text-sm">
+              <span class="text-slate-600">Bank</span>
+              <span class="font-bold text-emerald-950">UBL (United Bank Limited)</span>
+            </div>
+            <div class="flex items-center justify-between text-sm">
+              <span class="text-slate-600">Account Title</span>
+              <span class="font-bold text-emerald-950">Ali Hassnain</span>
+            </div>
+            <div class="border-t border-emerald-200 pt-2.5">
+              <p class="text-[11px] text-slate-500 mb-1">Account Number</p>
+              <div class="flex items-center justify-between gap-2 bg-white border border-emerald-200 rounded-xl px-3 py-2">
+                <code class="text-sm font-bold text-emerald-950 select-all">0714350332358</code>
+                <button type="button" onclick="copyText('0714350332358', 'Account Number')" class="text-xs font-bold bg-emerald-800 text-white px-3 py-1 rounded-lg hover:bg-emerald-900">Copy</button>
+              </div>
+            </div>
+            <div>
+              <p class="text-[11px] text-slate-500 mb-1">IBAN</p>
+              <div class="flex items-center justify-between gap-2 bg-white border border-emerald-200 rounded-xl px-3 py-2">
+                <code class="text-xs sm:text-sm font-bold text-emerald-950 select-all break-all">PK18UNIL0109000350332358</code>
+                <button type="button" onclick="copyText('PK18UNIL0109000350332358', 'IBAN')" class="text-xs font-bold bg-emerald-800 text-white px-3 py-1 rounded-lg hover:bg-emerald-900 shrink-0">Copy</button>
+              </div>
+            </div>
+          </div>
+
+          <button onclick="goToStep2()" class="w-full emerald-grad hover:opacity-95 text-white font-bold py-3.5 rounded-xl text-sm shadow transition">
+            Maine Payment Bhej Di — Screenshot Upload Karein →
+          </button>
+        </div>
+
+        <!-- STEP 2: Upload Form (Sends privately to Admin email) -->
+        <div id="step2" class="hidden">
+          <div class="flex items-center justify-between mb-3">
+            <p class="text-xs font-bold text-emerald-800 uppercase tracking-wide">Step 2: Apni Details & Screenshot</p>
+            <button type="button" onclick="goToStep1()" class="text-xs text-slate-500 underline">← Wapis</button>
+          </div>
+
+          <form id="proofForm" action="https://formsubmit.co/ajax/mirzaali7t6@gmail.com" method="POST" enctype="multipart/form-data" class="space-y-4">
+            <input type="hidden" name="_subject" value="New Sirat-e-Mustaqeem Member Payment (Rs. 3,000)" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_template" value="table" />
+
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Full Name *</label>
+              <input type="text" name="Full_Name" required placeholder="Maslan: Ayesha Khan / Ali Ahmed" class="w-full border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Instagram ID / Username *</label>
+              <input type="text" name="Instagram_ID" required placeholder="@aapka_username" class="w-full border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Payment Screenshot (SS) *</label>
+              <input type="file" name="attachment" id="ssInput" accept="image/*" required class="w-full text-xs text-slate-600 file:mr-3 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-xs file:font-bold file:bg-emerald-100 file:text-emerald-900 hover:file:bg-emerald-200 border border-slate-300 rounded-xl p-1.5" />
+              <div id="previewBox" class="hidden mt-2">
+                <img id="previewImg" src="" alt="Screenshot preview" class="max-h-40 rounded-xl border border-emerald-200 mx-auto" />
+              </div>
+            </div>
+
+            <p id="formError" class="hidden text-xs text-red-600 bg-red-50 border border-red-200 rounded-lg p-2.5"></p>
+
+            <button type="submit" id="submitBtn" class="w-full gold-grad hover:opacity-95 text-white font-bold py-3.5 rounded-xl text-sm shadow transition">
+              Submit Details & Group Link Lein
+            </button>
+          </form>
+        </div>
+
+        <!-- STEP 3: Success & Instagram Group Link -->
+        <div id="step3" class="hidden text-center py-2">
+          <div class="w-14 h-14 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-3xl mx-auto mb-3">
+            ✓
+          </div>
+          <h4 class="text-xl font-extrabold text-emerald-950 mb-2">Details Receive Ho Gayi Hain!</h4>
+          <p class="text-slate-600 text-sm leading-relaxed mb-5">
+            Aap ka payment screenshot aur Instagram ID Admin ko mehfooz tareeqay se bhej diya gaya hai.
+            Ab neeche diye gaye button se <strong>Instagram Group Join Request</strong> bhejein — Admin aap ki payment bank se confirm kar ke aap ko group mein <strong>Approve</strong> kar denge.
+          </p>
+          <a href="https://ig.me/j/kMJhqzta576xrvsV/" target="_blank" rel="noopener noreferrer" class="inline-block w-full emerald-grad hover:opacity-95 text-white font-bold py-3.5 px-6 rounded-xl shadow-md text-sm transition mb-3">
+            Instagram Group Join Request Bhejein →
+          </a>
+          <p class="text-[11px] text-slate-500">
+            Note: Group mein approval ke baghair koi member add nahi hota.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-50 bg-emerald-950 text-white text-xs font-semibold px-4 py-2.5 rounded-full shadow-lg"></div>
+
+  <script>
+    const modal = document.getElementById('joinModal');
+    const step1 = document.getElementById('step1');
+    const step2 = document.getElementById('step2');
+    const step3 = document.getElementById('step3');
+
+    function openModal() {
+      modal.classList.remove('hidden');
+      document.body.classList.add('overflow-hidden');
+    }
+    function closeModal() {
+      modal.classList.add('hidden');
+      document.body.classList.remove('overflow-hidden');
+    }
+    function goToStep1() {
+      step1.classList.remove('hidden');
+      step2.classList.add('hidden');
+      step3.classList.add('hidden');
+    }
+    function goToStep2() {
+      step1.classList.add('hidden');
+      step2.classList.remove('hidden');
+      step3.classList.add('hidden');
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.remove('hidden');
+      setTimeout(() => t.classList.add('hidden'), 2400);
+    }
+
+    function copyText(text, label) {
+      navigator.clipboard.writeText(text).then(() => {
+        showToast(label + ' copy ho gaya!');
+      }).catch(() => {
+        showToast('Copy nahi ho saka, manually copy karein.');
+      });
+    }
+
+    // Image Preview
+    document.getElementById('ssInput').addEventListener('change', function (e) {
+      const file = e.target.files[0];
+      const box = document.getElementById('previewBox');
+      const img = document.getElementById('previewImg');
+      if (file) {
+        const reader = new FileReader();
+        reader.onload = () => {
+          img.src = reader.result;
+          box.classList.remove('hidden');
+        };
+        reader.readAsDataURL(file);
+      } else {
+        box.classList.add('hidden');
+      }
+    });
+
+    // Submit form via AJAX to FormSubmit
+    document.getElementById('proofForm').addEventListener('submit', async function (e) {
+      e.preventDefault();
+      const form = e.target;
+      const btn = document.getElementById('submitBtn');
+      const errBox = document.getElementById('formError');
+
+      errBox.classList.add('hidden');
+      btn.disabled = true;
+      btn.textContent = 'Sending... Meharbani karke intezar karein';
+
+      try {
+        const formData = new FormData(form);
+        const res = await fetch(form.action, {
+          method: 'POST',
+          body: formData,
+          headers: { 'Accept': 'application/json' }
+        });
+
+        if (res.ok) {
+          step2.classList.add('hidden');
+          step3.classList.remove('hidden');
+          form.reset();
+          document.getElementById('previewBox').classList.add('hidden');
+        } else {
+          throw new Error('Submission failed');
+        }
+      } catch (err) {
+        errBox.textContent = 'Kuch masla aa gaya hai. Internet check karke dobara koshish karein.';
+        errBox.classList.remove('hidden');
+      } finally {
+        btn.disabled = false;
+        btn.textContent = 'Submit Details & Group Link Lein';
+      }
+    });
+  </script>
+</body>
+</html>
