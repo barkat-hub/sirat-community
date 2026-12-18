@@ -324,8 +324,7 @@
       btn.disabled = true;
       btn.textContent = 'Sending... Meharbani karke intezar karein';
 
-        try {
-      const formData = new FormData(form);
+    try {
       const fileInput = form.querySelector('input[type="file"]');
       const file = fileInput && fileInput.files && fileInput.files[0];
 
@@ -346,20 +345,26 @@
         throw new Error('Screenshot upload nahi ho saka.');
       }
 
-      if (fileInput && fileInput.name) {
-        formData.delete(fileInput.name);
+      const rawData = Object.fromEntries(new FormData(form).entries());
+      for (const key of Object.keys(rawData)) {
+        if (rawData[key] instanceof File) {
+          delete rawData[key];
+        }
       }
-      formData.delete('screenshot');
 
-      formData.append('access_key', 'b317791d-ad0d-4310-8d23-4d589e8a7e4f');
-      formData.append('subject', 'Sirat-e-Mustaqeem — New Joining Request');
-      formData.append('from_name', 'Sirat-e-Mustaqeem Website');
-      formData.append('payment_screenshot_url', imgJson.data.url);
-      formData.append('payment_screenshot_viewer', imgJson.data.url_viewer);
+      const payload = {
+        ...rawData,
+        access_key: 'b317791d-ad0d-4310-8d23-4d589e8a7e4f',
+        subject: 'Sirat-e-Mustaqeem — New Joining Request',
+        from_name: 'Sirat-e-Mustaqeem Website',
+        payment_screenshot_url: imgJson.data.url,
+        payment_screenshot_viewer: imgJson.data.url_viewer
+      };
 
       const res = await fetch('https://api.web3forms.com/submit', {
         method: 'POST',
-        body: formData
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify(payload)
       });
       const data = await res.json();
 
