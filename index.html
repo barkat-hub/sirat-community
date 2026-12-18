@@ -324,66 +324,68 @@
       btn.disabled = true;
       btn.textContent = 'Sending... Meharbani karke intezar karein';
 
-    try {
-      const fileInput = form.querySelector('input[type="file"]');
-      const file = fileInput && fileInput.files && fileInput.files[0];
+      try {
+        const fileInput = form.querySelector('input[type="file"]');
+        const file = fileInput && fileInput.files && fileInput.files[0];
 
-      if (!file) {
-        throw new Error('Payment screenshot lazmi attach karein.');
-      }
-
-      const imgData = new FormData();
-      imgData.append('image', file);
-
-      const imgRes = await fetch('https://api.imgbb.com/1/upload?key=715829e1037b540919332b2eabcd4af9', {
-        method: 'POST',
-        body: imgData
-      });
-      const imgJson = await imgRes.json();
-
-      if (!imgRes.ok || !imgJson.success) {
-        throw new Error('Screenshot upload nahi ho saka.');
-      }
-
-      const rawData = Object.fromEntries(new FormData(form).entries());
-      for (const key of Object.keys(rawData)) {
-        if (rawData[key] instanceof File) {
-          delete rawData[key];
+        if (!file) {
+          throw new Error('Payment screenshot lazmi attach karein.');
         }
-      
 
-      const payload = {
-        ...rawData,
-        access_key: 'b317791d-ad0d-4310-8d23-4d589e8a7e4f',
-        subject: 'Sirat-e-Mustaqeem — New Joining Request',
-        from_name: 'Sirat-e-Mustaqeem Website',
-        payment_screenshot_url: imgJson.data.url,
-        payment_screenshot_viewer: imgJson.data.url_viewer
-      };
+        const imgData = new FormData();
+        imgData.append('image', file);
 
-      const res = await fetch('https://api.web3forms.com/submit', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify(payload)
-      });
-      const data = await res.json();
+        const imgRes = await fetch('https://api.imgbb.com/1/upload?key=715829e1037b540919332b2eabcd4af9', {
+          method: 'POST',
+          body: imgData
+        });
+        const imgJson = await imgRes.json();
 
-      if (res.ok && data.success) {
-        step2.classList.add('hidden');
-        step3.classList.remove('hidden');
-        form.reset();
-        const prev = document.getElementById('preview');
-        if (prev) prev.textContent = '';
-      } else {
-        throw new Error(data.message || 'Submission failed');
+        if (!imgRes.ok || !imgJson.success) {
+          throw new Error('Screenshot upload nahi ho saka.');
+        }
+
+        const rawData = Object.fromEntries(new FormData(form).entries());
+        for (const key of Object.keys(rawData)) {
+          if (rawData[key] instanceof File) {
+            delete rawData[key];
+          }
+        }
+
+        const payload = {
+          ...rawData,
+          access_key: 'b317791d-ad0d-4310-8d23-4d589e8a7e4f',
+          subject: 'Sirat-e-Mustaqeem — New Joining Request',
+          from_name: 'Sirat-e-Mustaqeem Website',
+          payment_screenshot_url: imgJson.data.url,
+          payment_screenshot_viewer: imgJson.data.url_viewer
+        };
+
+        const res = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        const data = await res.json();
+
+        if (res.ok && data.success) {
+          const step2 = document.getElementById('step2');
+          const step3 = document.getElementById('step3');
+          if (step2) step2.classList.add('hidden');
+          if (step3) step3.classList.remove('hidden');
+          form.reset();
+          const prev = document.getElementById('preview');
+          if (prev) prev.textContent = '';
+        } else {
+          throw new Error(data.message || 'Submission failed');
+        }
+      } catch (err) {
+        errBox.textContent = 'Kuch masla aaya: ' + err.message;
+        errBox.classList.remove('hidden');
+      } finally {
+        btn.disabled = false;
+        btn.textContent = 'Submit Details';
       }
-    } catch (err) {
-      errBox.textContent = 'Kuch masla aaya: ' + err.message;
-      errBox.classList.remove('hidden');
-    } finally {
-      btn.disabled = false;
-      btn.textContent = 'Submit Details';
-    }
     });
   </script>
 </body>
